@@ -1,0 +1,10 @@
+pandas
+matplotlib
+scikit-learn
+autocorrect
+emoji
+contractions
+textacy
+nltk
+streamlit
+
